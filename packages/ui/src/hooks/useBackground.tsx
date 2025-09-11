@@ -15,6 +15,7 @@ export const useBackground = ({
   size,
   repeat,
 }: UseBackgroundProps) => {
+  // This is a hook to get the background color based on the theme
   const background = useMemo(() => {
     return {
       backgroundImage: image ? `url(${image})` : undefined,
